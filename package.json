@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-business-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Cloud API bot: support, study PDFs, scoped AI answers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.js",
+    "check": "node --check index.js"
+  },
+  "engines": { "node": ">=22.9" },
+  "dependencies": { "express": "^4.21.2" }
+}
